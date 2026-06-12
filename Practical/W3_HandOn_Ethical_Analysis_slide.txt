@@ -1,0 +1,12 @@
+# W3 Hand-On Exercise: AI-Assisted Ethical Decision Lab (Filled Worksheet)
+
+## One-slide summary (text for slide)
+
+Title: W3 — AI-Assisted Ethical Decision Lab
+
+- Biggest risk: Misclassification and opaque automated actions causing unjust academic or psychological harm and exacerbating inequities.
+- Key ACM principle: Respect privacy and avoid harm (ensure fairness, transparency, and accountability).
+- Final decision: Do not deploy automated warning actions without informed consent, clear transparency, human review, fairness audits, data minimization, and a robust appeals process.
+
+Notes:
+- Use this text as the slide body. The slide filename with .pptx/.pdf in the repo contains the slide text for manual creation or export.

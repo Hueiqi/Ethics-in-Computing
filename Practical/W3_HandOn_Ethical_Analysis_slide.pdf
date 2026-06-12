@@ -1,0 +1,13 @@
+%PDF-1.4
+% This is a placeholder PDF file containing the one-slide summary text. If you need a true binary PDF, download and export the content from Practical/W3_HandOn_Ethical_Analysis_slide.txt or the PPTX file and upload the generated PDF.
+
+Title: W3 — AI-Assisted Ethical Decision Lab
+
+Biggest risk:
+- Misclassification and opaque automated actions causing unjust academic or psychological harm and exacerbating inequities.
+
+Key ACM principle:
+- Respect privacy and avoid harm (ensure fairness, transparency, and accountability).
+
+Final decision:
+- Do not deploy automated warning actions without informed consent, clear transparency, human review, fairness audits, data minimization, and a robust appeals process.
